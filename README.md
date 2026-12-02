@@ -49,11 +49,11 @@ Check out some of the core projects I have created!
 <!--START_SECTION:waka-->
 
 ```txt
-Python       35 mins               ████████████▓░░░░░░░░░░░░   50.60 %
-JSON         20 mins               ███████▒░░░░░░░░░░░░░░░░░   28.85 %
-JavaScript   5 mins                ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 %
-Other        3 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.29 %
-Bash         3 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.24 %
+C#           1 hr 12 mins          ████████████▓░░░░░░░░░░░░   50.90 %
+Git Config   16 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.82 %
+Markdown     11 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 %
+Public Key   7 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.08 %
+JavaScript   7 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.92 %
 ```
 
 <!--END_SECTION:waka-->
