@@ -49,11 +49,11 @@ Check out some of the core projects I have created!
 <!--START_SECTION:waka-->
 
 ```txt
-C#           1 hr 12 mins          ████████████▓░░░░░░░░░░░░   50.90 %
-Git Config   16 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.82 %
-Markdown     11 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 %
-Public Key   7 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.08 %
-JavaScript   7 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.92 %
+C#           1 hr 12 mins          ███████████▓░░░░░░░░░░░░░   46.73 %
+Git Config   16 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.85 %
+Other        16 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.43 %
+Markdown     11 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.18 %
+Public Key   7 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.67 %
 ```
 
 <!--END_SECTION:waka-->
