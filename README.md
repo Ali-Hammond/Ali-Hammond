@@ -49,11 +49,11 @@ Check out some of the core projects I have created!
 <!--START_SECTION:waka-->
 
 ```txt
-Python       3 hrs 56 mins         ████████░░░░░░░░░░░░░░░░░   31.88 %
-JavaScript   3 hrs 22 mins         ██████▓░░░░░░░░░░░░░░░░░░   27.25 %
-QML          2 hrs 31 mins         █████░░░░░░░░░░░░░░░░░░░░   20.39 %
-Other        1 hr 2 mins           ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 %
-Markdown     46 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.28 %
+Python       3 hrs 56 mins         ████████░░░░░░░░░░░░░░░░░   32.19 %
+JavaScript   3 hrs 22 mins         ███████░░░░░░░░░░░░░░░░░░   27.51 %
+QML          2 hrs 31 mins         █████░░░░░░░░░░░░░░░░░░░░   20.59 %
+Other        49 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.74 %
+Markdown     46 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.34 %
 ```
 
 <!--END_SECTION:waka-->
