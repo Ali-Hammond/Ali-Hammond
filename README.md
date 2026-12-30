@@ -49,11 +49,11 @@ Check out some of the core projects I have created!
 <!--START_SECTION:waka-->
 
 ```txt
-JavaScript   5 hrs 24 mins         ██████▓░░░░░░░░░░░░░░░░░░   27.04 %
-CSS          4 hrs 10 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.93 %
-Markdown     4 hrs 1 min           █████░░░░░░░░░░░░░░░░░░░░   20.13 %
-Other        2 hrs 36 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.02 %
-MDX          2 hrs 7 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.61 %
+CSS          4 hrs 11 mins         ██████░░░░░░░░░░░░░░░░░░░   23.55 %
+Markdown     4 hrs                 █████▓░░░░░░░░░░░░░░░░░░░   22.58 %
+Other        3 hrs 38 mins         █████░░░░░░░░░░░░░░░░░░░░   20.52 %
+MDX          2 hrs 7 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.94 %
+JavaScript   2 hrs 3 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.55 %
 ```
 
 <!--END_SECTION:waka-->
